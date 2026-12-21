@@ -62,5 +62,6 @@ $RECYCLE.BIN/
 *.lnk
 
 environment.yaml
+.ipynb_checkpoints
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,git,visualstudiocode
