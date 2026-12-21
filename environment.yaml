@@ -1,0 +1,73 @@
+name: multi_modal
+
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.12
+  - pip
+  - jupyter
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - widgetsnbextension
+  - pip:
+      - jupyterlab-widgets
+      # AMD ROCm (RX 9070 XT = gfx1201)
+      - --extra-index-url https://stable.repo.amd.com/rocm/whl-next/
+      - torch[device-gfx1201]==2.13.0+rocm10.0.0
+      - torchvision[device-gfx1201]==0.28.0+rocm10.0.0
+      - torchaudio==2.11.0.2+rocm10.0.0
+
+      - tensorflow
+      - numpy
+      - pandas
+      - scipy
+      - openpyxl
+      - matplotlib
+      - seaborn
+      - plotly
+      - bokeh
+      - scikit-learn
+      - xgboost
+      - lightgbm
+      - imbalanced-learn
+      - pillow
+      - opencv-python
+      - tqdm
+      - pyyaml
+      - requests
+      - yfinance
+      - curl_cffi
+      - albumentations
+      - python-dotenv
+      - transformers
+      - datasets
+      - kaggle
+      - gensim
+      - konlpy
+      - timm
+      - hgtk
+      - Korpora
+      #- fasttext
+      - sentencepiece
+      - protobuf>=5.26.0
+      - tiktoken
+      - ultralytics
+      - medmnist
+ 
+      # -------------------------------------------------------------
+      # [Mecab 설치 가이드]
+      # 맥(Mac) 사용 시 터미널 선행 명령어:
+      # > brew unlink mecab
+      # > brew install mecab-ko mecab-ko-dic
+      # > sudo mkdir -p /usr/local/etc
+      # > sudo ln -s /opt/homebrew/etc/mecabrc /usr/local/etc/mecabrc
+      # -------------------------------------------------------------
+      
+      # 맥용 mecab
+      # mecab-python3
+      
+      # 윈도우용 (윈도우 환경이실 경우 위 mecab-python3 대신 아래 주석을 풀고 사용하세요)
+      - python-mecab-ko
