@@ -63,5 +63,7 @@ $RECYCLE.BIN/
 
 environment.yaml
 .ipynb_checkpoints
+opencv/images
+opencv/videos
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,git,visualstudiocode
