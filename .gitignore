@@ -67,3 +67,4 @@ opencv/images
 opencv/videos
 
 # End of https://www.toptal.com/developers/gitignore/api/windows,git,visualstudiocode
+.vscode/
