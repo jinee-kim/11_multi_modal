@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 
 #srcQuad = [[199, 144], [385, 179], [322, 350], [120, 309]]
 
-img = cv2.imread("./images/card_m.jpg")
+img = cv2.imread("./images/person.jpg")
 
 #블러를 처리할 영역
 srcQuad =np.array( [[199, 144], [385, 179], [322, 350], [120, 309]],np.int32)
